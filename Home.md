@@ -1,1 +1,1 @@
-Welcome to the liftie wiki!
+* [Widgets](Widgets)
