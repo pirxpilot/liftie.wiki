@@ -1,1 +1,1 @@
-* [Widgets](Widgets)
+* [Widgets](wiki/Widgets)
