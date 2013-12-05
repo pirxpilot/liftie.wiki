@@ -7,7 +7,7 @@ In HTML add this:
 
 ```html
    <!-- in the place where you want your widget rendered -->  
-   <div class="liftie-widget" data-resort="sugarloaf">
+   <div class="liftie-widget" data-resort="sugarloaf"/>
 
    <!-- at the bottom of page body -->
    <script src="http://liftie.info/scripts/liftie-embed.min.js" defer />
