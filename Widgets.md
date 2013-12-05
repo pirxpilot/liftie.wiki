@@ -24,4 +24,4 @@ You probably need some basic styling:
 }
 ```
 
-You can check how it works on [codepen](http://codepen.io/pirxpilot/pen/KGmvc)
+You can check how it works on [codepen](http://codepen.io/pirxpilot/pen/http://codepen.io/pirxpilot/pen/EwdLc)
